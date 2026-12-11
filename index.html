@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UZBAI — AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+    <aside class="sidebar">
+    <div class="logo">
+        <span>UZ</span>BAI
+        <small>AI ASSISTANT</small>
+    </div>
+
+    <button class="new-chat" onclick="newChat()">
+        + New Chat
+    </button>
+
+    <div class="side-title">MENU</div>
+    <div class="menu-item active">✦ Chat</div>
+    <div class="menu-item">◷ History</div>
+    <div class="menu-item">⚙ Settings</div>
+
+    <div class="sidebar-bottom">
+        <div class="user-avatar">U</div>
+        <div>
+            <strong>UZBAI User</strong>
+            <small>Personal Account</small>
+        </div>
+    </div>
+</aside>
+
+<main class="main">
+
+    <header class="topbar">
+        <div>
+            <span class="online-dot"></span>
+            UZBAI <span class="version">AI 1.0</span>
+        </div>
+        <div class="premium">✦ PREMIUM</div>
+    </header>
+
+    <section class="chat-area" id="chatArea">
+
+        <div class="welcome" id="welcome">
+            <div class="big-logo">UZ<span>BAI</span></div>
+            <h1>Welcome to UZBAI</h1>
+            <p>Your intelligent AI assistant.</p>
+
+            <div class="suggestions">
+                <button onclick="quickMessage('Tell me about artificial intelligence')">
+                    ✦ About AI
+                </button>
+                <button onclick="quickMessage('Help me learn JavaScript')">
+                    &lt;/&gt; Learn coding
+                </button>
+                <button onclick="quickMessage('Give me a creative business idea')">
+                    ◈ Business ideas
+                </button>
+            </div>
+        </div>
+
+        <div id="messages"></div>
+    </section>
+
+    <footer class="input-area">
+        <div class="input-box">
+            <textarea
+                id="messageInput"
+                placeholder="Message UZBAI..."
+                rows="1"
+            ></textarea>
+
+            <button id="sendBtn" onclick="sendMessage()">
+                ↑
+            </button>
+        </div>
+        <p>UZBAI can make mistakes. Check important information.</p>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
